@@ -1,0 +1,6 @@
+{
+  "name": "ResolveIQ",
+  "description": "AI-powered incident response agent with Groq analysis and Hindsight persistent memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+coverage/
+data/
+.export/
+.DS_Store
+*.log
+*.pem
+*.key
+*.zip
+.env*
+!.env.example
